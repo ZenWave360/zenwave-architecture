@@ -5,7 +5,7 @@ kotlin = "2.3.0"
 kotlinx-coroutines = "1.11.0"
 kotlinx-serialization = "1.10.0"
 kover = "0.9.4"
-maven-publish = "0.34.0"
+maven-publish = "0.37.0"
 
 [libraries]
 json-schema-ref-parser-kmp = { module = "io.zenwave360.jsonrefparser:json-schema-ref-parser-kmp", version.ref = "json-schema-ref-parser-kmp" }
